@@ -56,7 +56,11 @@
   }
 
   .glass-card {
-    @apply bg-bg-card/80 backdrop-blur-md border border-white/5 rounded-2xl;
+    @apply bg-bg-card/80 backdrop-blur-md border border-white/5 rounded-2xl transition-shadow duration-500;
+  }
+
+  .glass-card:hover {
+    @apply shadow-card-hover border-white/10;
   }
 
   .gradient-text {
@@ -73,6 +77,24 @@
 
   .hover-lift {
     @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-glow;
+  }
+
+  .hero-text-glow {
+    text-shadow: 0 0 40px rgba(255, 255, 255, 0.15), 0 0 80px rgba(255, 255, 255, 0.05);
+  }
+
+  .cta-glow {
+    @apply relative overflow-hidden;
+    transition: box-shadow 0.4s ease, transform 0.3s ease;
+  }
+
+  .cta-glow:hover {
+    box-shadow: 0 0 20px rgba(227, 25, 55, 0.4), 0 0 60px rgba(227, 25, 55, 0.15);
+    transform: translateY(-1px);
+  }
+
+  .cta-glow:active {
+    transform: translateY(0) scale(0.98);
   }
 }
 

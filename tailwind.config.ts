@@ -46,8 +46,10 @@ const config: Config = {
       },
       boxShadow: {
         card: '0 8px 32px rgba(0,0,0,0.4)',
-        glow: '0 0 24px rgba(227,25,55,0.3)',
-        'glow-lg': '0 0 48px rgba(227,25,55,0.2)',
+        glow: '0 0 20px rgba(227,25,55,0.25), 0 0 60px rgba(227,25,55,0.1)',
+        'glow-lg': '0 0 30px rgba(227,25,55,0.3), 0 0 80px rgba(227,25,55,0.12)',
+        'glow-subtle': '0 0 15px rgba(227,25,55,0.15), 0 0 40px rgba(227,25,55,0.06)',
+        'card-hover': '0 8px 32px rgba(0,0,0,0.5), 0 0 20px rgba(227,25,55,0.08)',
       },
     },
   },

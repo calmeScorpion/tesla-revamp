@@ -39,14 +39,31 @@ export default function HeroSection() {
 
       <div className="relative z-10 text-center section-padding pb-24 w-full">
         <motion.h1
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.15, ease: 'easeOut' }}
           className="text-5xl sm:text-7xl lg:text-[100px] font-bold tracking-[-0.04em] leading-[0.85] mb-5"
         >
-          <span className="text-white">Experience the</span>
-          <br />
-          <span className="gradient-text-red">Revolution</span>
+          <span className="block">
+            {'Experience the'.split(' ').map((word, i) => (
+              <motion.span
+                key={i}
+                initial={{ opacity: 0, y: 30, filter: 'blur(4px)' }}
+                animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+                transition={{ duration: 0.6, delay: 0.2 + i * 0.12, ease: 'easeOut' }}
+                className="inline-block text-white mr-[0.25em] hero-text-glow"
+              >
+                {word}
+              </motion.span>
+            ))}
+          </span>
+          <span className="block">
+            <motion.span
+              initial={{ opacity: 0, y: 30, filter: 'blur(4px)' }}
+              animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+              transition={{ duration: 0.7, delay: 0.56, ease: 'easeOut' }}
+              className="inline-block gradient-text-red"
+            >
+              Revolution
+            </motion.span>
+          </span>
         </motion.h1>
 
         <motion.p
@@ -67,7 +84,7 @@ export default function HeroSection() {
         >
           <Link
             href="/cars"
-            className="px-8 py-4 bg-tesla-red text-white font-medium rounded-full hover:bg-tesla-red/90 transition-all duration-300 hover:shadow-glow text-center"
+            className="px-8 py-4 bg-tesla-red text-white font-medium rounded-full hover:bg-tesla-red/90 transition-all duration-300 cta-glow text-center"
           >
             Order Now
           </Link>

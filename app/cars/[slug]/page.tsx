@@ -42,7 +42,7 @@ function StickyBottomBar({
             <div className="flex gap-3">
               <Link
                 href={`/cars/${slug}/build`}
-                className="px-6 py-3 bg-tesla-red text-white font-medium rounded-full hover:bg-tesla-red/90 transition-all duration-300 hover:shadow-glow text-sm"
+                className="px-6 py-3 bg-tesla-red text-white font-medium rounded-full hover:bg-tesla-red/90 transition-all duration-300 cta-glow text-sm"
               >
                 Build &amp; Price
               </Link>
@@ -247,7 +247,7 @@ function CarDetailContent() {
           >
             <Link
               href={`/cars/${car.slug}/build`}
-              className="px-8 py-4 bg-tesla-red text-white font-medium rounded-full hover:bg-tesla-red/90 transition-all duration-300 hover:shadow-glow text-center"
+              className="px-8 py-4 bg-tesla-red text-white font-medium rounded-full hover:bg-tesla-red/90 transition-all duration-300 cta-glow text-center"
             >
               Build &amp; Price — ${currentPrice.toLocaleString()}
             </Link>

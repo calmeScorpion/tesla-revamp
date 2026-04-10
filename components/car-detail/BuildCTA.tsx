@@ -24,7 +24,7 @@ export default function BuildCTA({ slug, price }: BuildCTAProps) {
       <div className="space-y-3">
         <Link
           href={`/cars/${slug}/build`}
-          className="block w-full px-6 py-4 bg-tesla-red text-white font-medium rounded-xl text-center hover:bg-tesla-red/90 transition-all duration-300 hover:shadow-glow"
+          className="block w-full px-6 py-4 bg-tesla-red text-white font-medium rounded-xl text-center hover:bg-tesla-red/90 transition-all duration-300 cta-glow"
         >
           Build &amp; Price
         </Link>

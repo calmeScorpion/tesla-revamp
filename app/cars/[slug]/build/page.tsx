@@ -249,7 +249,7 @@ export default function BuildPage() {
                     </button>
                     <button
                       onClick={() => setOrderComplete(true)}
-                      className="px-8 py-4 bg-tesla-red text-white font-semibold rounded-xl hover:bg-tesla-red/90 transition-all duration-300 hover:shadow-glow"
+                      className="px-8 py-4 bg-tesla-red text-white font-semibold rounded-xl hover:bg-tesla-red/90 transition-all duration-300 cta-glow"
                     >
                       Complete Order
                     </button>
