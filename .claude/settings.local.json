@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(npm run:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(docker-compose ps:*)",
+      "Bash(docker-compose down:*)",
+      "Bash(docker exec:*)",
+      "Bash(netstat -ano)",
+      "Bash(tasklist //FI \"PID eq 6672\")",
+      "Bash(DATABASE_URL=\"postgresql://tesla_user:secret@localhost:5433/tesla_db\" npm run seed)",
+      "WebSearch",
+      "WebFetch(domain:unsplash.com)",
+      "WebFetch(domain:www.pexels.com)",
+      "WebFetch(domain:www.tesla.com)",
+      "WebFetch(domain:commons.wikimedia.org)",
+      "WebFetch(domain:github.com)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Tesla_Model_S_2024_Blue.jpg/1280px-Tesla_Model_S_2024_Blue.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Tesla_Model_3_Highland_Pearl_White_Multi-Coat_%281%29.jpg/1280px-Tesla_Model_3_Highland_Pearl_White_Multi-Coat_%281%29.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/2024_Tesla_Cybertruck_Foundation_Series_IMG_0620.jpg/1280px-2024_Tesla_Cybertruck_Foundation_Series_IMG_0620.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tesla_Roadster%2C_Grand_Basel_2018_01.jpg/1280px-Tesla_Roadster%2C_Grand_Basel_2018_01.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tesla_Model_X_Plaid_Front.jpg/1280px-Tesla_Model_X_Plaid_Front.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Tesla_Model_Y_2025_RWD_Quicksilver_-_front.jpg/1280px-Tesla_Model_Y_2025_RWD_Quicksilver_-_front.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/2017_Tesla_Roadster_2.0_Petersen_Automotive_Museum.jpg/1280px-2017_Tesla_Roadster_2.0_Petersen_Automotive_Museum.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/2024_Tesla_Cybertruck_%28black%29.jpg/1280px-2024_Tesla_Cybertruck_%28black%29.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Black_Tesla_Model_S_on_N_Jones_Blvd.jpg/1280px-Black_Tesla_Model_S_on_N_Jones_Blvd.jpg\")",
+      "Bash(npx ts-node --project tsconfig.seed.json -r reflect-metadata -e ':*)",
+      "Bash(curl -s \"http://localhost:3000/api/cars?page=1&limit=9&sortBy=newest\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d['success'], len\\(d['data']\\), 'cars'\\)\")",
+      "Bash(node -e \"let d='';process.stdin.on\\('data',c=>d+=c\\);process.stdin.on\\('end',\\(\\)=>{const j=JSON.parse\\(d\\);console.log\\(j.success, j.data.length, 'cars'\\)}\\)\")",
+      "WebFetch(domain:www.plerdy.com)",
+      "WebFetch(domain:medium.com)"
+    ]
+  }
+}
