@@ -37,7 +37,7 @@ const features = [
 
 export default function FeaturesSection() {
   return (
-    <section className="py-32 bg-bg-secondary relative overflow-hidden">
+    <section id="features" className="min-h-screen py-32 bg-bg-secondary relative overflow-hidden flex items-center">
       {/* Subtle gradient accent */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-tesla-red/5 rounded-full blur-[150px]" />
 

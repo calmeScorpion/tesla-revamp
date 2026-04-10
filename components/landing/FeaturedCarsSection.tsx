@@ -124,7 +124,7 @@ export default function FeaturedCarsSection() {
   const cars = data?.data || [];
 
   return (
-    <section className="py-32 bg-bg-primary relative">
+    <section id="vehicles" className="min-h-screen py-32 bg-bg-primary relative flex items-center">
       <div className="section-padding">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

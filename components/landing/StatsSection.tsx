@@ -66,9 +66,9 @@ const stats = [
 
 export default function StatsSection() {
   return (
-    <section className="py-24 bg-bg-primary relative">
+    <section className="min-h-screen bg-bg-primary relative flex items-center">
       <div className="absolute inset-0 bg-gradient-to-b from-bg-secondary/50 to-transparent" />
-      <div className="section-padding relative">
+      <div className="section-padding relative w-full">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-12">
           {stats.map((stat) => (
             <StatItem key={stat.label} {...stat} />

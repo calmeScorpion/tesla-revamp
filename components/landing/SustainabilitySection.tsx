@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 export default function SustainabilitySection() {
   return (
-    <section className="py-32 bg-bg-secondary relative overflow-hidden">
+    <section id="sustainability" className="min-h-screen py-32 bg-bg-secondary relative overflow-hidden flex items-center">
       {/* Background glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-accent/5 rounded-full blur-[150px]" />
 

@@ -6,12 +6,22 @@ import SustainabilitySection from '@/components/landing/SustainabilitySection';
 
 export default function HomePage() {
   return (
-    <>
-      <HeroSection />
-      <StatsSection />
-      <FeaturesSection />
-      <FeaturedCarsSection />
-      <SustainabilitySection />
-    </>
+    <main className="snap-scroll-container">
+      <div className="snap-start">
+        <HeroSection />
+      </div>
+      <div className="snap-start">
+        <StatsSection />
+      </div>
+      <div className="snap-start">
+        <FeaturesSection />
+      </div>
+      <div className="snap-start">
+        <FeaturedCarsSection />
+      </div>
+      <div className="snap-start">
+        <SustainabilitySection />
+      </div>
+    </main>
   );
 }

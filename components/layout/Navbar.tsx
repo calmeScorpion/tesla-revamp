@@ -5,8 +5,10 @@ import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const navLinks = [
-  { href: '/', label: 'Home' },
-  { href: '/cars', label: 'Vehicles' },
+  { href: '/#features', label: 'Features' },
+  { href: '/#vehicles', label: 'Vehicles' },
+  { href: '/#sustainability', label: 'Sustainability' },
+  { href: '/cars', label: 'All Models' },
 ];
 
 export default function Navbar() {
@@ -39,12 +41,12 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop nav */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-6">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-tesla-white/70 hover:text-tesla-white transition-colors duration-200"
+                className="text-[13px] font-medium text-tesla-white/70 hover:text-tesla-white transition-colors duration-200"
               >
                 {link.label}
               </Link>
@@ -93,12 +95,12 @@ export default function Navbar() {
                 key={link.href}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.1 }}
+                transition={{ delay: i * 0.05 }}
               >
                 <Link
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="text-3xl font-light text-tesla-white hover:text-tesla-red transition-colors"
+                  className="text-2xl font-light text-tesla-white hover:text-tesla-red transition-colors"
                 >
                   {link.label}
                 </Link>
@@ -107,12 +109,13 @@ export default function Navbar() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
+              transition={{ delay: 0.25 }}
+              className="mt-4"
             >
               <Link
                 href="/cars"
                 onClick={() => setMobileOpen(false)}
-                className="px-8 py-3 bg-tesla-red text-white text-lg font-medium rounded-full"
+                className="px-8 py-3 bg-tesla-red text-white text-lg font-medium rounded-full text-center"
               >
                 Order Now
               </Link>

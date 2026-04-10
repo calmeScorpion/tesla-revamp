@@ -21,7 +21,7 @@ export default function RootLayout({
       <body className="font-body min-h-screen flex flex-col">
         <StoreProvider>
           <Navbar />
-          <main className="flex-1">{children}</main>
+          <div className="flex-1">{children}</div>
           <Footer />
         </StoreProvider>
       </body>

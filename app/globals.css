@@ -33,10 +33,16 @@
   body {
     @apply bg-bg-primary text-tesla-white antialiased;
     font-feature-settings: "rlig" 1, "calt" 1;
+    overflow-x: hidden;
   }
 
   html {
     scroll-behavior: smooth;
+  }
+
+  /* When the landing page snap container is present, enable snap on html */
+  html:has(.snap-scroll-container) {
+    scroll-snap-type: y proximity;
   }
 }
 
